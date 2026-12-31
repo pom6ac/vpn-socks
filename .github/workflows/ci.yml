@@ -34,7 +34,7 @@ jobs:
         with:
           go-version-file: admin/go.mod
           cache-dependency-path: admin/go.sum
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Keep in sync with the version used locally (config: admin/.golangci.yml, v2 format).
           version: v2.15.0
